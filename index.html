@@ -274,6 +274,9 @@ input[type=time]{background:transparent;color:var(--ink);border:1px solid var(--
   const $ = id => document.getElementById(id);
   const PRIMARY = 'https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1';
   const BACKUP = ['https://cdn.woodpecker-becrux.ts.net', '/backup'].join('');
+  const BACKUP = ['https://cdn.woodpecker-becrux.ts.net/stream', '/fALLBACK'].join('');
+  const BACKUP = ['https://cdn.woodpecker-becrux.ts.net/fallback', '/fALLBACK'].join('');
+
   const LOGO = 'https://glownetwork.net/the-glow-network.png';
   const LIVE_ARTWORK = true;
   const STATIC_ART = [96,128,192,256,384,512].map(s => ({ src: LOGO, sizes: s+'x'+s, type: 'image/png' }));
